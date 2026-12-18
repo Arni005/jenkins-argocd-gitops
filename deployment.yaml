@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: arni005/jenkins-argocd-app:latest
+          image: arni005/jenkins-argocd-app:2
           ports:
             - containerPort: 80
