@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: jenkins-demo
+  namespace: jenkins-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: jenkins-demo
+  template:
+    metadata:
+      labels:
+        app: jenkins-demo
+    spec:
+      containers:
+        - name: nginx
+          image: arni005/jenkins-argocd-app:latest
+          ports:
+            - containerPort: 80
